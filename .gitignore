@@ -1,0 +1,8 @@
+﻿/dist/
+/tests/
+*.user
+*.pdb
+*.exe
+*.zip
+*.jsonl
+*.wav.tmp
